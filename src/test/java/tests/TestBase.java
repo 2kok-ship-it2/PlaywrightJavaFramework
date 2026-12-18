@@ -37,8 +37,9 @@ public class TestBase {
         {
             browser = playwright.webkit().launch();
         }else {
-            //Browser browser = playwright.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false));
-            browser = playwright.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false));
+            // Browser browser = playwright.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false));
+           // browser = playwright.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false));
+            browser = playwright.chromium().launch();
         }
 
         context = browser.newContext();
