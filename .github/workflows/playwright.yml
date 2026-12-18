@@ -5,7 +5,7 @@ on:
   pull_request:
     branches: [ main, master ]
 
-  workflow_dispath:
+  workflow_dispatch:
     inputs:
       browser:
         description: 'Browser to run tests on'
@@ -19,7 +19,7 @@ on:
       environment:
         description: "Environemnts to run tests against"
         required: true
-        default: dev
+        default: 'dev'
         type: choice
         options:
           - qa
