@@ -1,0 +1,22 @@
+Using playwright mcp, perform below steps manually on the browser. Understand the flow and grab the real locators. Then generate  playwright script(java) for same as per the page object standards used in this framework by creating new test file in tests folder. You can refer to the EventHubBookingPageObjectTest.java file to understand the pattern used in this framework to write test files.
+
+Navigate to
+Enter username kokdaren@gmail.com and password   and click on submit
+Verify home page is loaded - use browse events as checkpoint for successful navigation
+Click on My Bookings tab
+View Details of the first available booking
+Verify bookings/* page is displayed
+Click on Cancel Booking
+Verify Booking is cancelled successfully and the record disappeared
+
+
+Using playwright MCP, perform below steps manually on the browser. Understand the flow and grab the real locators. Then generate  playwright script(java) for same as per the page object standards used in this framework by creating new test file in tests folder. You can refer to the FrameworkDataDrivenTest.java file to understand the pattern used in this framework to write test files.
+
+Navigate to https://eventhub.rahulshettyacademy.com/login
+Enter username kokdaren@gmail.com and password t3x@sisVast and click on submit
+Verify home page is loaded - use browse events as checkpoint for successful navigation
+Click on My Bookings tab
+View Details of the first available booking
+Verify bookings/* page is displayed
+Click on Cancel Booking
+Verify Booking is cancelled successfully and the record disappeared

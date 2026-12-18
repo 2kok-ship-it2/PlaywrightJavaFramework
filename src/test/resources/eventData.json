@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Holiday Time Conference",
+    "description": "Celebrate Xmas in New York.",
+    "venue": "New York Times Square",
+    "city": "New York",
+    "eventDate": "2026-12-24T10:14",
+    "price": "300",
+    "totalSeats": "600",
+    "customerName": "Barbie Doll",
+    "customerEmail": "barbie@homeworld.net",
+    "phoneNum": "905 876 3563"
+  },
+  {
+    "title": "Hollywood Moonlight Night — Los Angeles",
+    "description": "An evening of live music performed by rock stars.",
+    "venue": "Dome, NSCI SVP Stadium",
+    "city": "Los Angeles",
+    "eventDate": "2026-12-31T10:14",
+    "price": "150",
+    "totalSeats": "1000",
+    "customerName": "Howdy Dowdy",
+    "customerEmail": "hdowdy@abc.net",
+    "phoneNum": "905 012 1021"
+  }
+]
