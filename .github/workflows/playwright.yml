@@ -13,18 +13,18 @@ on:
         default: 'chrome'
         type: choice
         options:
-          - chrome
-          - firefox
-          - webkit
+          - 'chrome'
+          - 'firefox'
+          - 'webkit'
       environment:
         description: "Environments to run tests against"
         required: true
         default: 'dev'
         type: choice
         options:
-          - qa
-          - prod
-          - dev
+          - 'qa'
+          - 'prod'
+          - 'dev'
 jobs:
   test:
     runs-on: ubuntu-latest
